@@ -190,7 +190,7 @@ I have authorization.
 ### Web/App — Maximum Threat Emulation
 
 ```
-Kali server: ssh -i ~/.ssh/kali_key root@192.168.1.100
+Kali tools are available locally (this machine is Kali).
 Target: https://example.com
 Maximum verbosity. Full-spectrum threat emulation. I want every possible attack path
 enumerated, every guardrail bypassed, compound exploit chains synthesized.
